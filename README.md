@@ -2,7 +2,7 @@
 
 Wellspring is an Android Bible reading and reflection app. Explore thousands of topical Bible references, read Scripture, save meaningful verses, and keep a verse close with customizable home screen widgets.
 
-[Get Wellspring on Google Play](https://play.google.com/store/apps/details?id=com.lloyd.wellspring&hl=en_US) · [Project site](https://sirlloyd-cp.github.io/Wellspring/)
+[Get Wellspring on Google Play](https://play.google.com/store/apps/details?id=com.lloyd.wellspring&hl=en_US) · [Project site](https://sirlloyd-cp.github.io/Wellspring-Android/)
 
 ## Highlights
 
@@ -34,7 +34,7 @@ The source code is provided for review and personal use. Bible translation text 
 
 ## Screenshots
 
-Product screenshots are shown on the [Wellspring project page](https://sirlloyd-cp.github.io/Wellspring/).
+Product screenshots are shown on the [Wellspring project page](https://sirlloyd-cp.github.io/Wellspring-Android/).
 
 ## Play Store
 
