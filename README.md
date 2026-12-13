@@ -32,10 +32,6 @@ Google and Huawei service configuration files are not included. Add your own `ap
 
 The source code is provided for review and personal use. Bible translation text and third-party libraries remain subject to their respective licenses and terms. See [app/src/main/assets/OFL.txt](app/src/main/assets/OFL.txt) for the included font license.
 
-## Screenshots
-
-Product screenshots are shown on the [Wellspring project page](https://sirlloyd-cp.github.io/Wellspring-Android/).
-
 ## Play Store
 
 [Wellspring on Google Play](https://play.google.com/store/apps/details?id=com.lloyd.wellspring&hl=en_US)
