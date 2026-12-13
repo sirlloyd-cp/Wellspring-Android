@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Wellspring</string>
+    <string name="widget_refresh_desc">Refresh Verse</string>
+    <string name="widget_refresh_custom">Custom interval</string>
+    <string name="widget_refresh_every">Refresh every</string>
+    <string name="widget_refresh_minutes">Minutes</string>
+    <string name="widget_refresh_hours">Hours</string>
+    <string name="widget_refresh_days">Days</string>
+    <string name="widget_refresh_minimum">Minimum interval is %1$d minutes.</string>
+    <string name="widget_refresh_whole_number">Enter a whole number.</string>
+    <string name="widget_error_no_bookmarks">No bookmarks found. Add some in the app!</string>
+    <string name="widget_error_refresh">Tap to refresh</string>
+    <string name="widget_edit_title">Customize widget</string>
+    <string name="widget_title_random">Random Verses</string>
+    <string name="widget_title_bookmarks">Bookmarks</string>
+    <string name="verse_preview">Preview verse</string>
+    <string name="verse_preview_close">Close</string>
+    <string name="previous_verse">Previous verse</string>
+    <string name="next_verse">Next verse</string>
+    <string name="verse_gesture_tip_title">Verse gestures</string>
+    <string name="verse_gesture_tip_hold">Long-press a verse in the list to preview it.</string>
+    <string name="verse_gesture_tip_swipe">Open a verse, then swipe left for the next verse or right for the previous one.</string>
+    <string name="verse_gesture_tip_dismiss">Got it</string>
+    <string name="read_in_context">Read in context</string>
+    <string name="verse_context_back">Back</string>
+    <string name="verse_context_chapter">Chapter %1$d</string>
+    <string name="verse_context_previous_chapter">Previous chapter</string>
+    <string name="verse_context_next_chapter">Next chapter</string>
+    <string name="verse_context_unavailable">Chapter context is unavailable for this reference.</string>
+    <string name="verse_context_load_failed">Couldn’t load this chapter. Check your connection and try again.</string>
+    <string name="verse_context_retry">Retry</string>
+    <string name="verse_context_selected">Selected verse</string>
+</resources>

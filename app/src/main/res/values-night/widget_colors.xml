@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dynamic colors that follow system theme (Dark variant) -->
+    <color name="widget_bg_dynamic">#0F172A</color>
+    <color name="widget_text_pri_dynamic">#FFFFFF</color>
+    <color name="widget_text_sec_dynamic">#60A5FA</color>
+    <color name="widget_text_ter_dynamic">#94A3B8</color>
+</resources>

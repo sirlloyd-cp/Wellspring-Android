@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.kotlin/
+**/.DS_Store
+/build/
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+# Local service configuration and credentials
+/google-services.json
+/app/google-services.json
+/agconnect-services.json
+/app/agconnect-services.json
+/.firebaserc
+# Signing material
+*.jks
+*.keystore
+*.p12
+# Generated release artifacts
+*.apk
+*.aab
+mapping.txt

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:initialLayout="@layout/verse_widget"
+    android:minWidth="180dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="70dp"
+    android:previewImage="@mipmap/ic_launcher"
+    android:description="@string/widget_edit_title"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:configure="com.lloyd.wellspring.widget.VerseWidgetConfigureActivity"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />

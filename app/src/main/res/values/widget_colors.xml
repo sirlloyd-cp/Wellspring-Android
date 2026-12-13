@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dynamic colors that follow system theme -->
+    <color name="widget_bg_dynamic">#F8FAFC</color>
+    <color name="widget_text_pri_dynamic">#1E293B</color>
+    <color name="widget_text_sec_dynamic">#2563EB</color>
+    <color name="widget_text_ter_dynamic">#64748B</color>
+
+    <!-- Explicit Light colors -->
+    <color name="widget_bg_light_fixed">#F8FAFC</color>
+    <color name="widget_text_pri_light_fixed">#1E293B</color>
+    <color name="widget_text_sec_light_fixed">#2563EB</color>
+    <color name="widget_text_ter_light_fixed">#64748B</color>
+
+    <!-- Explicit Dark colors -->
+    <color name="widget_bg_dark_fixed">#0F172A</color>
+    <color name="widget_text_pri_dark_fixed">#FFFFFF</color>
+    <color name="widget_text_sec_dark_fixed">#60A5FA</color>
+    <color name="widget_text_ter_dark_fixed">#94A3B8</color>
+</resources>

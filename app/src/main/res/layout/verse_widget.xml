@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/widget_topic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@+id/widget_refresh"
+        android:text="@string/widget_title_random"
+        android:textAllCaps="true"
+        android:textColor="#60A5FA"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1" />
+
+    <ImageButton
+        android:id="@+id/widget_refresh"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/widget_refresh_desc"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_rotate"
+        android:alpha="0.3" />
+
+    <TextView
+        android:id="@+id/widget_verse_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/widget_topic"
+        android:layout_above="@+id/widget_reference"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:maxLines="5"
+        android:text="Thy word is a lamp unto my feet, and a light unto my path."
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:fontFamily="serif"
+        android:lineSpacingExtra="6dp" />
+
+    <TextView
+        android:id="@+id/widget_reference"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:text="Psalm 119:105"
+        android:textColor="#94A3B8"
+        android:textSize="13sp" />
+
+</RelativeLayout>

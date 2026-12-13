@@ -1,0 +1,32 @@
+<resources>
+    <string name="bookmark_sync_title">Bookmark Sync</string>
+    <string name="bookmark_sync_intro">Bookmark Sync saves your bookmarks online so you can find your saved verses on another device or restore them on a new phone. Sign in with the same Wellspring account on each device.</string>
+    <string name="bookmark_sync_email">Email</string>
+    <string name="bookmark_sync_password">Password</string>
+    <string name="bookmark_sync_sign_in">Sign in</string>
+    <string name="bookmark_sync_create">Create account</string>
+    <string name="bookmark_sync_reset">Reset password</string>
+    <string name="bookmark_sync_reset_sent">If an account exists for that email, you’ll receive a password reset link.</string>
+    <string name="bookmark_sync_verify_intro">Open the verification link in your email to start syncing bookmarks.</string>
+    <string name="bookmark_sync_verified">I’ve verified my email</string>
+    <string name="bookmark_sync_resend">Resend verification email</string>
+    <string name="bookmark_sync_verification_sent">Verification email sent.</string>
+    <string name="bookmark_sync_verify_pending">Your email is still unverified. Open the link from Wellspring and try again.</string>
+    <string name="bookmark_sync_sign_out">Sign out</string>
+    <string name="bookmark_sync_delete">Delete account</string>
+    <string name="bookmark_sync_delete_intro">Enter your password to permanently delete your sync account and its bookmarks.</string>
+    <string name="bookmark_sync_deleted">Your account and its bookmarks were deleted.</string>
+    <string name="bookmark_sync_delete_pending">Account deletion is in progress. Select Delete account to finish.</string>
+    <string name="bookmark_sync_connecting">Connecting to bookmark sync…</string>
+    <string name="bookmark_sync_uploading">Syncing bookmarks…</string>
+    <string name="bookmark_sync_up_to_date">Bookmarks are up to date.</string>
+    <string name="bookmark_sync_offline">Waiting for a connection. You can still use bookmarks offline.</string>
+    <string name="bookmark_sync_retrying">Bookmark sync is unavailable. Wellspring will try again.</string>
+    <string name="bookmark_sync_working">Working…</string>
+    <string name="bookmark_sync_network_error">Check your internet connection and try again.</string>
+    <string name="bookmark_sync_rate_limited">Too many attempts. Try again later.</string>
+    <string name="bookmark_sync_weak_password">Choose a stronger password.</string>
+    <string name="bookmark_sync_bad_credentials">Check the email address or password and try again.</string>
+    <string name="bookmark_sync_existing_account">This email already has an account. Sign in or reset your password.</string>
+    <string name="bookmark_sync_action_failed">Wellspring couldn’t complete that request. Try again.</string>
+</resources>
