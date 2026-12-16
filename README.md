@@ -26,7 +26,6 @@ The Bible API key is read from the Gradle property `apiBibleKey`. Supply it loca
 apiBibleKey=YOUR_API_KEY
 ```
 
-Google and Huawei service configuration files are not included. Add your own `app/google-services.json` and `app/agconnect-services.json` only when configuring those services. Never commit credentials or signing keys.
 
 ## Source and third-party content
 
